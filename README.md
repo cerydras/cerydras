@@ -12,7 +12,7 @@
 <img width="100" height="52" div align="right" alt="Screenshot 2025-09-24 011128" src="https://github.com/user-attachments/assets/270a54e2-9475-4d14-8553-c2dde60a0d31" />
 
 i miss roblox chat bro <br>
-i can1t verify shit cus <br>
+i can`t verify shit cus <br>
 of bein in middle east
 
 ---
