@@ -7,6 +7,8 @@
     <tr><td align="center">
    <p align="center">
 
+this is @fiamereaver speaking~
+
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjScfAT9nSiUgtc_BCRAR0WGHnxVdqmPLZjWNxtNCZtD7UmVz3bOSMhDWg&s=10" width="180" height="80" title="stars go pew pew"> <img width="100"  alt="dyle" src="https://github.com/user-attachments/assets/65487a8d-3cca-4a3e-bf4c-6e0aac9cc889" /> <br><br>
 
 <img width="100" height="52" div align="right" alt="Screenshot 2025-09-24 011128" src="https://github.com/user-attachments/assets/270a54e2-9475-4d14-8553-c2dde60a0d31" />
